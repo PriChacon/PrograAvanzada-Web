@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|e:\\repositories\\ufide\\progra avanzada web\\2025\\cuatrimestre iii\\paw3\\paw3\\paw3.servicelocator\\services\\dogdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|solutionrelative:paw3.servicelocator\\services\\dogdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|e:\\repositories\\ufide\\progra avanzada web\\2025\\cuatrimestre iii\\paw3\\paw3\\paw3.servicelocator\\controllers\\servicelocatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|solutionrelative:paw3.servicelocator\\controllers\\servicelocatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AE5209A-1D74-427D-90B3-99E5C54BE005}|PAW3.Mvc\\PAW3.Mvc.csproj|e:\\repositories\\ufide\\progra avanzada web\\2025\\cuatrimestre iii\\paw3\\paw3\\paw3.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AE5209A-1D74-427D-90B3-99E5C54BE005}|PAW3.Mvc\\PAW3.Mvc.csproj|solutionrelative:paw3.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|e:\\repositories\\ufide\\progra avanzada web\\2025\\cuatrimestre iii\\paw3\\paw3\\paw3.servicelocator\\services\\tempdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|solutionrelative:paw3.servicelocator\\services\\tempdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AE5209A-1D74-427D-90B3-99E5C54BE005}|PAW3.Mvc\\PAW3.Mvc.csproj|e:\\repositories\\ufide\\progra avanzada web\\2025\\cuatrimestre iii\\paw3\\paw3\\paw3.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AE5209A-1D74-427D-90B3-99E5C54BE005}|PAW3.Mvc\\PAW3.Mvc.csproj|solutionrelative:paw3.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|e:\\repositories\\ufide\\progra avanzada web\\2025\\cuatrimestre iii\\paw3\\paw3\\paw3.servicelocator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47CC8BB2-0E03-464F-BF5D-FC137B05BEE0}|PAW3.ServiceLocator\\PAW3.ServiceLocator.csproj|solutionrelative:paw3.servicelocator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AE5209A-1D74-427D-90B3-99E5C54BE005}|PAW3.Mvc\\PAW3.Mvc.csproj|e:\\repositories\\ufide\\progra avanzada web\\2025\\cuatrimestre iii\\paw3\\paw3\\paw3.mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AE5209A-1D74-427D-90B3-99E5C54BE005}|PAW3.Mvc\\PAW3.Mvc.csproj|solutionrelative:paw3.mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.Mvc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PAW3.Mvc\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.Mvc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PAW3.Mvc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T01:23:02.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceLocatorController.cs",
+              "DocumentMoniker": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Controllers\\ServiceLocatorController.cs",
+              "RelativeDocumentMoniker": "PAW3.ServiceLocator\\Controllers\\ServiceLocatorController.cs",
+              "ToolTip": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Controllers\\ServiceLocatorController.cs",
+              "RelativeToolTip": "PAW3.ServiceLocator\\Controllers\\ServiceLocatorController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T02:24:48.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TempDataService.cs",
+              "DocumentMoniker": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Services\\TempDataService.cs",
+              "RelativeDocumentMoniker": "PAW3.ServiceLocator\\Services\\TempDataService.cs",
+              "ToolTip": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Services\\TempDataService.cs",
+              "RelativeToolTip": "PAW3.ServiceLocator\\Services\\TempDataService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T02:39:20.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DogDataService.cs",
+              "DocumentMoniker": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Services\\DogDataService.cs",
+              "RelativeDocumentMoniker": "PAW3.ServiceLocator\\Services\\DogDataService.cs",
+              "ToolTip": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Services\\DogDataService.cs",
+              "RelativeToolTip": "PAW3.ServiceLocator\\Services\\DogDataService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T02:10:01.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.Mvc\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PAW3.Mvc\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.Mvc\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PAW3.Mvc\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T02:35:05.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.Mvc\\Program.cs",
+              "RelativeDocumentMoniker": "PAW3.Mvc\\Program.cs",
+              "ToolTip": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.Mvc\\Program.cs",
+              "RelativeToolTip": "PAW3.Mvc\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T01:22:30.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Program.cs",
+              "RelativeDocumentMoniker": "PAW3.ServiceLocator\\Program.cs",
+              "ToolTip": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.ServiceLocator\\Program.cs",
+              "RelativeToolTip": "PAW3.ServiceLocator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T02:40:56.106Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

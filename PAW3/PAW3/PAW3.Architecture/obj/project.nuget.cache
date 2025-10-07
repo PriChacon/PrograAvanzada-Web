@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "x6gq7u7oDe0=",
+  "success": true,
+  "projectFilePath": "E:\\repositories\\UFide\\Progra Avanzada Web\\2025\\Cuatrimestre III\\PAW3\\PAW3\\PAW3.Architecture\\PAW3.Architecture.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.9\\microsoft.extensions.configuration.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.9\\microsoft.extensions.primitives.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PAW3.Data/1.0.0": {
+        "runtime": {
+          "PAW3.Data.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PAW3.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
